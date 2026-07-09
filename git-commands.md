@@ -23,6 +23,10 @@ git switch <ブランチ名>
 # 別のブランチ（例: develop）の変更を、現在のブランチ（例: main）に統合
 git merge develop
 ```
+```bash
+# 直前のコミットの内容を確認
+git show
+```
 
 ## 3. 歴史を美しく保つためのコマンド
 ```bash
